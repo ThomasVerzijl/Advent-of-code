@@ -24,10 +24,18 @@ function myDisplayer(text) {
   console.log(a);
   const result = a[a.length - 1][0] * a[a.length - 2][0];
   console.log(result);
-  let numb1 = a[a.length - 1][0];
-  let numb2 = a[a.length - 2][0];
-  let numb3 = a[a.length - 3][0];
+  let highnumb1 = a[a.length - 1][0];
+  let highnumb2 = a[a.length - 2][0];
+  let highnumb3 = a[a.length - 3][0];
 
-  const answer = numb1 * numb2 * numb3;
-  console.log(answer);
+  const highanswer = highnumb1 * highnumb2 * highnumb3;
+  console.log("high" + highanswer);
+
+  let lownumb1 = a[0][0];
+  console.log(lownumb1);
+  let lownumb2 = a[1][0];
+  let lownumb3 = a[2][0];
+
+  const lowanswer = lownumb1 * lownumb2 * lownumb3;
+  console.log("low" + lowanswer);
 }
