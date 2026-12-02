@@ -62,16 +62,6 @@ function biggestStep() {
     distance = distance + best_dis;
     current_pos = best_pos;
     order[best_letter]--;
-    console.log(
-      "picked " +
-        best_letter +
-        " (+" +
-        best_dis +
-        ") -> pos: " +
-        current_pos +
-        ", total: " +
-        distance,
-    );
   }
 
   console.log("final distance: " + distance);
